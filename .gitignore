@@ -1,0 +1,17 @@
+node_modules
+dist
+target
+.vscode
+.idea
+.DS_Store
+
+# Tauri
+src-tauri/target
+
+# Logs
+logs
+*.log
+
+# Env
+.env
+.env.local
